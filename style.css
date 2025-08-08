@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(/carimg.webp);
+    background-size: cover;
+}   
+.box{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+nav{
+    background-color: black;
+    justify-content: space-between;
+    display: flex;
+    height: 10vh;
+    padding: 0px 20px ;
+    align-items: center;
+    margin: auto;
+    color: white;
+}
+main{
+    height: 80vh;
+}
+.container{
+    text-align: center;
+    padding-top: 80px;
+    font-size: 50px;
+}
+.container :nth-child(1){
+    
+    color: white;
+}
+.container :nth-child(2){
+    
+    color: yellow;
+    font-weight: bolder;
+}
+.container :nth-child(3){
+   
+    color: white;
+}
+.container :nth-child(4){
+   
+    color: rgb(255, 7, 222);
+    font-weight: bolder;
+}
+p{
+    text-align: center;
+    color: white;
+    font-size: 35px;
+}
+button{
+   display: block;
+   margin: 300px auto 0px auto;
+   width: 450px;
+   height: 100px;
+   color: white;
+   font-size: 55px;
+   border-radius: 50px;
+   background-color: red;
+   border: none;
+
+}
